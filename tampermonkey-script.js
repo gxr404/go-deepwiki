@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         github-go-deepwiki
 // @namespace
-// @version      0.5
+// @version      0.6
 // @description  github仓库跳转到deepwiki
 // @source       https://github.com/gxr404/go-deepwiki
 // @author       gxr404
@@ -53,7 +53,7 @@ function createGoDeepWikiDOM() {
       <a href="${deepWikiUrl}"
         target="_blank"
         rel="nofollow"
-        aria-label="Go DeepDeepwikiWiki"
+        aria-label="Go Deepwiki"
         data-view-component="true"
         class="tooltipped tooltipped-sw btn-sm btn">
         Go Deepwiki
